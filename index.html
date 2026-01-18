@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>星火物语 - 3D粒子动态圣诞树 (Web版)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="gameCanvas"></canvas>
+    
+    <div id="ui-container">
+        <div id="controls">
+            <button class="fw-btn" data-type="sphere">球形</button>
+            <button class="fw-btn" data-type="circle">圆形</button>
+            <button class="fw-btn" data-type="chrysanthemum">菊花形</button>
+            <button class="fw-btn" data-type="willow">柳条形</button>
+            <button class="fw-btn" data-type="ring">环形</button>
+            <button class="fw-btn" data-type="heart">心形</button>
+            <button class="fw-btn" data-type="star">星形</button>
+            <button class="fw-btn" data-type="smiley">笑脸</button>
+            <button class="fw-btn" data-type="spiral">螺旋形</button>
+            <button class="fw-btn" data-type="waterfall">瀑布形</button>
+            <button class="fw-btn" data-type="five_star">五角星</button>
+            <button class="fw-btn" data-type="tree">圣诞树</button>
+        </div>
+        
+        <div id="power-container">
+            <div id="power-bar">
+                <div id="power-fill"></div>
+                <div id="power-ball"></div>
+            </div>
+            <div id="power-label">Power</div>
+        </div>
+        
+        <div id="fullscreen-btn" class="icon-btn">⛶</div>
+    </div>
+
+    <div id="start-overlay">
+        <div class="content">
+            <h1>星火物语</h1>
+            <p>点击屏幕开始</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
